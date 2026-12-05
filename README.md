@@ -8,9 +8,9 @@ A [make.fun](https://make.fun) Mini entry for **The Excuse You Blurt Out After W
 
 ## The entry
 
-> In my defense, the backup lived in the same folder as the database — so technically the database backed itself up. Into the void.
+> In my defense, the backup was in the same folder as the database — so technically the database backed itself up. Into the void.
 
-One line (129 characters): the excuse a developer blurts out in the first second after deleting the production database. Real developer texture (backups, folders), a punchline that turns where the reader can't see it coming — the backup died with the thing it was meant to save.
+One line (127 characters): the excuse a developer blurts out in the first second after deleting the production database. Real developer texture (backups, folders), a punchline that turns where the reader can't see it coming — the backup died with the thing it was meant to save.
 
 ## How it works
 

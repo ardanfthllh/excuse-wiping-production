@@ -21,7 +21,7 @@ import sys
 
 # The entry: one line, at most 140 characters.
 ENTRY = (
-    "In my defense, the backup lived in the same folder as the "
+    "In my defense, the backup was in the same folder as the "
     "database \u2014 so technically the database backed itself up. "
     "Into the void."
 )
